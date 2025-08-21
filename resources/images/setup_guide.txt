@@ -1,0 +1,25 @@
+
+Reference Images Setup Guide
+============================
+
+To use the image validation system, you need to create reference images for game UI elements.
+
+Required reference images:
+1. game_launched.png - A unique element visible when the game is fully loaded
+2. main_menu.png - Main menu screen identifier
+3. battle_button.png - Battle/attack button
+4. collect_button.png - Resource collection button
+5. alliance_button.png - Alliance menu button
+
+How to create reference images:
+1. Run the app once to generate debug screenshots
+2. Use an image editor to crop the debug screenshots
+3. Save cropped images with the exact names listed above
+4. Place them in the resources/images/ folder
+
+Tips:
+- Choose unique UI elements that don't change
+- Crop images to be as small as possible while remaining unique
+- Avoid areas with changing text or numbers
+- Test your reference images by running verification
+        

@@ -1,0 +1,27 @@
+{
+  "ldplayer": {
+    "installation_path": "",
+    "console_timeout": 30,
+    "startup_timeout": 120
+  },
+  "game": {
+    "package_name": "com.farlightgames.callofdragon",
+    "launch_timeout": 60,
+    "verification_attempts": 3
+  },
+  "automation": {
+    "task_delay_min": 1.0,
+    "task_delay_max": 3.0,
+    "element_timeout": 5,
+    "image_match_threshold": 0.8
+  },
+  "adb": {
+    "path": "adb",
+    "connection_timeout": 10
+  },
+  "logging": {
+    "level": "INFO",
+    "max_log_files": 5,
+    "max_log_size_mb": 10
+  }
+}
